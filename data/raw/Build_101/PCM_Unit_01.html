@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PCM Regression Report - Build 101</title>
+</head>
+<body>
+    <h1>PCM Regression Test Report</h1>
+
+    <p>Build: 101</p>
+    <p>ECU: PCM</p>
+    <p>Tool: CANoe / vTESTstudio</p>
+
+    <table border="1">
+        <tr>
+            <th>Test Case ID</th>
+            <th>Description</th>
+            <th>Result</th>
+            <th>Failure Details</th>
+        </tr>
+        <tr>
+            <td>TC_PCM_001</td>
+            <td>Engine speed monitoring</td>
+            <td>PASS</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>TC_PCM_002</td>
+            <td>CAN communication timeout</td>
+            <td>FAIL</td>
+            <td>Expected timeout detection within 500 ms, actual detection not observed.</td>
+        </tr>
+        <tr>
+            <td>TC_PCM_003</td>
+            <td>Torque monitoring</td>
+            <td>PASS</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>TC_PCM_004</td>
+            <td>Diagnostic session</td>
+            <td>FAIL</td>
+            <td>ECU did not enter extended diagnostic session after request.</td>
+        </tr>
+        <tr>
+            <td>TC_PCM_005</td>
+            <td>ECU watchdog monitoring</td>
+            <td>PASS</td>
+            <td></td>
+        </tr>
+    </table>
+</body>
+</html>

@@ -1,0 +1,137 @@
+[
+    {
+        "test_case_id": "TC_PCM_001",
+        "description": "Engine speed monitoring",
+        "result": "PASS",
+        "failure_details": "",
+        "build_id": "Build_101",
+        "test_unit": "PCM_Unit_01",
+        "report_name": "PCM_Unit_01.html"
+    },
+    {
+        "test_case_id": "TC_PCM_002",
+        "description": "CAN communication timeout",
+        "result": "FAIL",
+        "failure_details": "Expected timeout detection within 500 ms, actual detection not observed.",
+        "build_id": "Build_101",
+        "test_unit": "PCM_Unit_01",
+        "report_name": "PCM_Unit_01.html"
+    },
+    {
+        "test_case_id": "TC_PCM_003",
+        "description": "Torque monitoring",
+        "result": "PASS",
+        "failure_details": "",
+        "build_id": "Build_101",
+        "test_unit": "PCM_Unit_01",
+        "report_name": "PCM_Unit_01.html"
+    },
+    {
+        "test_case_id": "TC_PCM_004",
+        "description": "Diagnostic session",
+        "result": "FAIL",
+        "failure_details": "ECU did not enter extended diagnostic session after request.",
+        "build_id": "Build_101",
+        "test_unit": "PCM_Unit_01",
+        "report_name": "PCM_Unit_01.html"
+    },
+    {
+        "test_case_id": "TC_PCM_005",
+        "description": "ECU watchdog monitoring",
+        "result": "PASS",
+        "failure_details": "",
+        "build_id": "Build_101",
+        "test_unit": "PCM_Unit_01",
+        "report_name": "PCM_Unit_01.html"
+    },
+    {
+        "test_case_id": "TC_PCM_006",
+        "description": "CAN message transmission",
+        "result": "PASS",
+        "failure_details": "",
+        "build_id": "Build_101",
+        "test_unit": "PCM_Unit_02",
+        "report_name": "PCM_Unit_02.html"
+    },
+    {
+        "test_case_id": "TC_PCM_007",
+        "description": "CAN bus-off recovery",
+        "result": "PASS",
+        "failure_details": "",
+        "build_id": "Build_101",
+        "test_unit": "PCM_Unit_02",
+        "report_name": "PCM_Unit_02.html"
+    },
+    {
+        "test_case_id": "TC_PCM_008",
+        "description": "CAN signal validation",
+        "result": "FAIL",
+        "failure_details": "Received CAN signal value differs from the expected value.",
+        "build_id": "Build_101",
+        "test_unit": "PCM_Unit_02",
+        "report_name": "PCM_Unit_02.html"
+    },
+    {
+        "test_case_id": "TC_PCM_009",
+        "description": "CAN message cycle time",
+        "result": "PASS",
+        "failure_details": "",
+        "build_id": "Build_101",
+        "test_unit": "PCM_Unit_02",
+        "report_name": "PCM_Unit_02.html"
+    },
+    {
+        "test_case_id": "TC_PCM_010",
+        "description": "CAN communication startup",
+        "result": "PASS",
+        "failure_details": "",
+        "build_id": "Build_101",
+        "test_unit": "PCM_Unit_02",
+        "report_name": "PCM_Unit_02.html"
+    },
+    {
+        "test_case_id": "TC_PCM_011",
+        "description": "Diagnostic session control",
+        "result": "PASS",
+        "failure_details": "",
+        "build_id": "Build_101",
+        "test_unit": "PCM_Unit_03",
+        "report_name": "PCM_Unit_03.html"
+    },
+    {
+        "test_case_id": "TC_PCM_012",
+        "description": "DTC read operation",
+        "result": "PASS",
+        "failure_details": "",
+        "build_id": "Build_101",
+        "test_unit": "PCM_Unit_03",
+        "report_name": "PCM_Unit_03.html"
+    },
+    {
+        "test_case_id": "TC_PCM_013",
+        "description": "DTC clear operation",
+        "result": "FAIL",
+        "failure_details": "ECU did not clear the stored DTC after receiving the clear diagnostic request.",
+        "build_id": "Build_101",
+        "test_unit": "PCM_Unit_03",
+        "report_name": "PCM_Unit_03.html"
+    },
+    {
+        "test_case_id": "TC_PCM_014",
+        "description": "ECU reset",
+        "result": "PASS",
+        "failure_details": "",
+        "build_id": "Build_101",
+        "test_unit": "PCM_Unit_03",
+        "report_name": "PCM_Unit_03.html"
+    },
+    {
+        "test_case_id": "TC_PCM_015",
+        "description": "Security access",
+        "result": "PASS",
+        "failure_details": "",
+        "build_id": "Build_101",
+        "test_unit": "PCM_Unit_03",
+        "report_name": "PCM_Unit_03.html"
+    }
+]

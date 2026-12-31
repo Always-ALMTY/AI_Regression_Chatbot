@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PCM Regression Report - Build 101</title>
+</head>
+<body>
+    <h1>PCM Regression Test Report</h1>
+
+    <p>Build: 101</p>
+    <p>ECU: PCM</p>
+    <p>Tool: CANoe / vTESTstudio</p>
+
+    <table border="1">
+        <tr>
+            <th>Test Case ID</th>
+            <th>Description</th>
+            <th>Result</th>
+            <th>Failure Details</th>
+        </tr>
+        <tr>
+            <td>TC_PCM_011</td>
+            <td>Diagnostic session control</td>
+            <td>PASS</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>TC_PCM_012</td>
+            <td>DTC read operation</td>
+            <td>PASS</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>TC_PCM_013</td>
+            <td>DTC clear operation</td>
+            <td>FAIL</td>
+            <td>ECU did not clear the stored DTC after receiving the clear diagnostic request.</td>
+        </tr>
+        <tr>
+            <td>TC_PCM_014</td>
+            <td>ECU reset</td>
+            <td>PASS</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>TC_PCM_015</td>
+            <td>Security access</td>
+            <td>PASS</td>
+            <td></td>
+        </tr>
+    </table>
+</body>
+</html>
